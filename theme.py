@@ -1,0 +1,35 @@
+BG = "#0F0E13"  # app background
+SURFACE = "#18161F"  # sidebar / panels
+CARD = "#211E2B"  # rows, cards, inputs
+CARD_HOVER = "#2A2733"
+DIVIDER = "#2A2733"
+
+ACCENT = "#8B5CF6"  # primary purple
+ACCENT_HOVER = "#A78BFA"
+ACCENT_DIM = "#5B3FA0"  # for progress track / subtle fills
+ACCENT_GLOW = "#4C3575"  # background glow behind art
+
+TEXT_PRIMARY = "#EDEBF3"
+TEXT_SECONDARY = "#9491A3"
+TEXT_MUTED = "#6B6878"
+DANGER = "#E5566B"
+
+FONT_FAMILY = "Segoe UI"
+FONT_FAMILY_BOLD = "Segoe UI Semibold"
+
+FONT_H1 = (FONT_FAMILY_BOLD, 22)
+FONT_H2 = (FONT_FAMILY_BOLD, 15)
+FONT_BODY = (FONT_FAMILY, 13)
+FONT_BODY_BOLD = (FONT_FAMILY_BOLD, 13)
+FONT_SMALL = (FONT_FAMILY, 11)
+FONT_TINY = (FONT_FAMILY, 10)
+
+# shouout tailwindcss
+PAD_XS = 4
+PAD_SM = 8
+PAD_MD = 16
+PAD_LG = 24
+
+SIDEBAR_WIDTH = 220
+PLAYER_BAR_HEIGHT = 96
+ROW_HEIGHT = 40
